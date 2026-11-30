@@ -7,38 +7,17 @@
 
 /* CSS variables */
 :root {
-    /* Interface colors */
-    --color-background-section: #ede7e0;
-    --color-navigation: #a6907b;
-    --color-benefits: #d9c8b8;
-    --color-benefits-gradient: rgba(217, 200, 184, 0.93);
-    --color-text: #1b1915;
-    --color-text-muted: #666;
-    --color-white: white;
-    --color-logo: #f3f2f2;
-    --color-hero-heading: #fffdfd;
-    --color-hero-text: #fefefe;
-    --color-hero-button-text: rgb(15, 8, 8);
-    --color-black: #000000;
-    --color-footer: #4f4b42;
-    --color-footer-text: #cebbad;
-    --color-copyright: #ebd5bf;
-    --color-control-border: #8a857d;
-    --color-details-border: #8c8984;
+    /* Interface farver */
+    --color-light-social-background: #ede7e0;
+    --color-light-app-social-text: #1b1915;
+    --color-footer-background-and-social-icons: #4f4b42;
+    --color-gallery-and-color-button-border: #8a857d;
+    --color-product-details-border: #8c8984;
 
-    /* Product colors */
-    --color-dusty-rose: #d8a0a0;
-    --color-sage-green: #8a987c;
-    --color-moonlight-white: #f2eee5;
-    --color-lavender-mist: #c8bdd5;
-
-    /* Typography */
-    --font-primary: 'Montserrat', sans-serif;
-
-    --font-hero: sans-serif;
-    --font-footer: Verdana, Geneva, Tahoma, sans-serif;
-    --font-copyright: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    --font-montserrat: Montserrat;
+    /* Typografi */
+    --font-headings-and-body: 'Montserrat', sans-serif;
+    --font-hero-headings-and-button: sans-serif;
+    --font-product-price-and-details: Montserrat;
 }
 
 
