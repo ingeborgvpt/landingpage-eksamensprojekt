@@ -20,21 +20,20 @@
     --font-product-price-and-details: Montserrat;
 }
 
-
 h2 {
-    font-family: var(--font-primary);
+    font-family: var(--font-headings-and-body);
     font-weight: 100;
     font-size: 65px;
 }
 
 h3 {
-    font-family: var(--font-primary);
+    font-family: var(--font-headings-and-body);
     font-weight: 100;
     font-size: 18px;
 }
 
 p {
-    font-family: var(--font-primary);
+    font-family: var(--font-headings-and-body);
     font-size: 13px;
     line-height: 18px;
 }
@@ -90,10 +89,10 @@ b {
 }
 
 #lumina_audio {
-    font-family: var(--font-primary);
+    font-family: var(--font-headings-and-body);
     font-weight: 100;
     font-size: 40px;
-    color: var(--color-logo);
+    color: #f3f2f2;
     display: flex;
     margin-top: 0px;
 }
@@ -105,41 +104,41 @@ b {
 #lumina_one {
     padding-top: 10%;
     width: 15em;
-    color: var(--color-white);
-    font-family: var(--font-primary);
+    color: white;
+    font-family: var(--font-headings-and-body);
 }
 
 #h1_1{
-    font-family: var(--font-hero);
+    font-family: var(--font-hero-headings-and-button);
     font-weight: 500;
     line-height: 110%;
     font-size: 50px;
-    color: var(--color-hero-heading);
+    color: #fffdfd;
 }
 
 .header p {
-    font-family: var(--font-primary);
+    font-family: var(--font-headings-and-body);
     font-size: 13px;
     font-weight: 300;
     line-height: 18px;
     font-weight: lighter;
-    color: var(--color-hero-text);
+    color: #fefefe;
 }
 
 #h1_2 {
-    font-family: var(--font-hero);
+    font-family: var(--font-hero-headings-and-button);
     font-weight: 100;
     font-size: 50px;
     margin-bottom: 2%;
-    color: var(--color-white);
+    color: white;
 }
 
 .header button {
-    color: var(--color-hero-button-text);
-    font-family: var(--font-hero);
+    color: rgb(15, 8, 8);
+    font-family: var(--font-hero-headings-and-button);
     font-size: large;
     font-weight: bolder;
-    background-color: var(--color-white);
+    background-color: white;
     height: 50px;
     width: 240px;
     border-radius: 50px;
@@ -155,8 +154,8 @@ b {
     justify-content: space-between;
     align-items: center;
     padding: 30px 8%;
-    background: var(--color-benefits);
-    background: linear-gradient(180deg,var(--color-benefits-gradient) 0%, var(--color-white) 100%);
+    background: #d9c8b8;
+    background: linear-gradient(180deg,rgba(217, 200, 184, 0.93) 0%, white 100%);
 }
 .benefit {
     display: flex;
@@ -176,7 +175,7 @@ b {
 .benefit p {
     margin: 0;
     font-size: 13px;
-    color: var(--color-text-muted);
+    color: #666;
 }
 
 /*body*/
@@ -188,13 +187,13 @@ b {
 /*Light setion*/
 
 #light {
-    background-color: var(--color-background-section);
+    background-color: var(--color-light-social-background);
     height: auto;
     padding: 65px;
 }
 
 #light h1 {
-    font-family: var(--font-primary);
+    font-family: var(--font-headings-and-body);
     font-weight: 100;
     font-size: 65px;
 }
@@ -204,8 +203,8 @@ b {
 }
 
 #light p {
-    color: var(--color-text);
-    font-family: var(--font-primary);
+    color: var(--color-light-app-social-text);
+    font-family: var(--font-headings-and-body);
     font-weight: 200;
     font-size: medium;
     width: 90%;
@@ -266,7 +265,7 @@ b {
 
 #app h1 {
     /* padding: 0 0 0 65px; */
-    font-family: var(--font-primary);
+    font-family: var(--font-headings-and-body);
     font-weight: 100;
     font-size: 65px;
 }
@@ -276,8 +275,8 @@ b {
 }
 
 #app p {
-    color: var(--color-text);
-    font-family: var(--font-primary);
+    color: var(--color-light-app-social-text);
+    font-family: var(--font-headings-and-body);
     font-weight: 200;
     font-size: medium;
     width: 90%;
@@ -311,12 +310,12 @@ b {
 
 #social {
     height: auto;
-    background-color: var(--color-background-section);
+    background-color: var(--color-light-social-background);
     padding: 65px 0 65px 65px;
 }
 
 #social h1 {
-    font-family: var(--font-primary);
+    font-family: var(--font-headings-and-body);
     font-weight: 100;
     font-size: 65px;
 }
@@ -326,16 +325,16 @@ b {
 }
 
 #social h3 {
-    color: var(--color-text);
+    color: var(--color-light-app-social-text);
     letter-spacing: 3px;
-    font-family: var(--font-primary);
+    font-family: var(--font-headings-and-body);
     font-weight: 200;
     font-size: x-large;
 }
 
 #social p {
-    color: var(--color-text);
-    font-family: var(--font-primary);
+    color: var(--color-light-app-social-text);
+    font-family: var(--font-headings-and-body);
     font-weight: 200;
     font-size: medium;
     width: 90%;
@@ -369,13 +368,13 @@ b {
 }
 
 .sound_p_color i {
-    color: var(--color-footer);
+    color: var(--color-footer-background-and-social-icons);
 }
 
 /*footer*/
 
 footer  {
-    background-color: var(--color-footer);
+    background-color: var(--color-footer-background-and-social-icons);
     width: 100%;
     justify-content: space-evenly;
     padding-left: 5%;
@@ -385,10 +384,10 @@ footer  {
     float: left;
     padding: 50px 50px;
     height: auto;
-    font-family: var(--font-footer);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
     font-size: smaller;
     font-weight: bolder;
-    color: var(--color-footer-text);
+    color: #cebbad;
     line-height: 300%;
     width: 25%;
 }
@@ -406,12 +405,12 @@ footer  {
 
 .copyright {
     position: relative;
-    color: var(--color-copyright);
+    color: #ebd5bf;
     bottom: 5px;
     left: 3%;
     font-size: 14px;
     font-weight: 400;
-    font-family: var(--font-copyright);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 /*Find your tone styling*/
@@ -435,7 +434,7 @@ footer  {
     height: 70px;
     object-fit: cover;
     display: block;
-    border: 1px solid var(--color-control-border);
+    border: 1px solid var(--color-gallery-and-color-button-border);
     border-radius: 6px;
 }
 
@@ -497,7 +496,7 @@ footer  {
     border: none;
     border-radius: 8px;
     cursor: pointer;
-    border: 1px solid var(--color-control-border);
+    border: 1px solid var(--color-gallery-and-color-button-border);
     margin-top: -5px;
 }
 
@@ -508,23 +507,23 @@ footer  {
     border: none;
     border-radius: 8px;
     cursor: pointer;
-    border: 1px solid var(--color-control-border);
+    border: 1px solid var(--color-gallery-and-color-button-border);
 }
 
 .dusty-rose {
-    background-color: var(--color-dusty-rose);
+    background-color: #d8a0a0;
 }
 
 .sage-green {
-    background-color: var(--color-sage-green);
+    background-color: #8a987c;
 }
 
 .moonlight-white {
-    background-color: var(--color-moonlight-white);
+    background-color: #f2eee5;
 }
 
 .lavender-mist {
-    background-color: var(--color-lavender-mist);
+    background-color: #c8bdd5;
 }
 
 .purchase {
@@ -540,12 +539,12 @@ footer  {
     font-size: 48px;
     font-weight: 700;
     margin: 0 0 10px 0;
-    font-family: var(--font-montserrat);
+    font-family: var(--font-product-price-and-details);
 }
 
 .purchase button {
-    background-color: var(--color-black);
-    color: var(--color-white);
+    background-color: #000000;
+    color: white;
     border: none;
     border-radius: 30px;
     padding: 10px 30px;
@@ -557,8 +556,8 @@ footer  {
 
 /*styling af details / summary */
 .product-details {
-    border-top: 1px solid var(--color-details-border);
-    font-family: var(--font-montserrat);
+    border-top: 1px solid var(--color-product-details-border);
+    font-family: var(--font-product-price-and-details);
     margin-top: 20px;
     flex: 1;
     min-height: 0;
@@ -566,7 +565,7 @@ footer  {
 }
 
 .product-details details {
-    border-bottom: 1px solid var(--color-details-border);
+    border-bottom: 1px solid var(--color-product-details-border);
 }
 
 .product-details summary {
@@ -598,7 +597,7 @@ footer  {
 
 header {
     width: 100%;
-    background: var(--color-navigation);
+    background: #a6907b;
     display: flex;
     gap: 2%;
     flex-direction: row;
