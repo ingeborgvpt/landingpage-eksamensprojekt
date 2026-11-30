@@ -1,2 +1,2 @@
 # LUMINA Audio landingpage
-Af gruppe 2
+Eksamensprojekt af Ingeborg Vandana Pilegaard
