@@ -80,10 +80,10 @@ productImages.forEach(function(image) {
     // Tilpasser baggrundsfarven til sliderens aktuelle værdi
     slider.style.background = `linear-gradient(
       to right,
-      #04AA6D 0%,
-      #04AA6D ${value}%,
-      #d3d3d3 ${value}%,
-      #d3d3d3 100%
+      #A6907B 0%,
+      #A6907B ${value}%,
+      #EDE7E0 ${value}%,
+      #EDE7E0 100%
     )`;
   }
 
