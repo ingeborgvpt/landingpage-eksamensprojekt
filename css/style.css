@@ -34,7 +34,7 @@ h3 {
 
 p {
     font-family: var(--font-headings-and-body);
-    font-size: 13px;
+    font-size: medium;
     line-height: 18px;
 }
 
@@ -254,7 +254,6 @@ b {
 .light_chill_img, .light_party_img, .light_sunset_img {
     border-radius: 30px;
 }
-
 
 /*Social */
 
