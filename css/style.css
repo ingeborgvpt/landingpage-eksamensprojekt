@@ -255,56 +255,6 @@ b {
     border-radius: 30px;
 }
 
-/*App section*/
-
-#app {
-    height: 757px;
-    background-image: url(../img/try_our_app_1.jpg);
-    padding: 65px;
-}
-
-#app h1 {
-    /* padding: 0 0 0 65px; */
-    font-family: var(--font-headings-and-body);
-    font-weight: 100;
-    font-size: 65px;
-}
-
-#app h1 b {
-    font-weight: 700;
-}
-
-#app p {
-    color: var(--color-light-app-social-text);
-    font-family: var(--font-headings-and-body);
-    font-weight: 200;
-    font-size: medium;
-    width: 90%;
-    padding-bottom: 40px;
-}
-
-#app_knapper {
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    margin-top: 80px;
-}
-
-.app_downloads {
-    margin-top: 20px;
-    display: flex;
-    flex-direction: row;
-    gap: 20px;
-}
-
-#app_knapper button {
-    width: fit-content;
-    height: fit-content;
-    background-color: transparent;
-    border-width: 0px;
-    border-color: transparent;
-    border-radius: 30px;
-}
 
 /*Social */
 
@@ -622,4 +572,10 @@ li {
 
 a {
     text-decoration: none;
+}
+
+/* mood sektion */
+#mood {
+    background-color: var(--color-light-social-background);
+    padding: 65px;
 }
