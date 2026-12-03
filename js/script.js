@@ -1,5 +1,4 @@
 "use strict;"
-
 //ARRAY MED PRODUKTINFOMATION
 const luminaVariants = [
     {
@@ -27,7 +26,7 @@ const luminaVariants = [
         price: 1499
     }
 ];
-//PRODUKT FARVSKIFT
+//PRODUKT FARVSE- og INFORMATIONS SKIFT
 const colorButtons = document.querySelectorAll(".colors button"); // finde mine produktfarve-knappe
 const mainImage = document.querySelector(".product-image img"); // finder mit hoved-billede
 const productImages = document.querySelectorAll(".thumbnails img"); // finde mine mindre billeder
@@ -63,4 +62,5 @@ productImages.forEach(function(image) {
         mainImage.src = image.src;
     });
 });
+
 //BRIGHTNESS RANGE SLIDER
