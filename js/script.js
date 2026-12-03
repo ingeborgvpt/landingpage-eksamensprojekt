@@ -44,6 +44,9 @@ colorButtons.forEach(function(button) { //for each gennemgår alle farveknappern
         button.classList.add("active"); //tilføjer style-delen "active" på dén knap der er klikket på
         
         const selectedColor = button.id; //den henter id'en fra den valgte produktfarve-knap
+        const selectedVariant = luminaVariants.find(function(variant) {
+            return variant.id === selectedColor;
+        }); //finder den produktvariant i mit objektarray, der matcher den valgte farves ID
 
         mainImage.src = `img/front-${selectedColor}.png`; //ændre billedestien via src, § indsat for at den vælger farven (som const foreskriver)
 
