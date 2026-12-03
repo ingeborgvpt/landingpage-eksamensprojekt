@@ -63,4 +63,32 @@ productImages.forEach(function(image) {
     });
 });
 
-//BRIGHTNESS RANGE SLIDER
+//BRIGHTNESS RANGE SLIDER (udarbedet i W3 schools og indsat)
+// Henter slideren og elementet, der viser procentværdien
+  const slider = document.getElementById("brightnessRange");
+  const output = document.getElementById("demo");
+
+  // Funktion, der opdaterer sliderens værdi og baggrundsfarve
+  function updateSlider() {
+
+    // Henter sliderens aktuelle værdi
+    const value = slider.value;
+
+    // Opdaterer den viste procentværdi i HTML
+    output.innerHTML = value;
+
+    // Tilpasser baggrundsfarven til sliderens aktuelle værdi
+    slider.style.background = `linear-gradient(
+      to right,
+      #04AA6D 0%,
+      #04AA6D ${value}%,
+      #d3d3d3 ${value}%,
+      #d3d3d3 100%
+    )`;
+  }
+
+  // Kalder funktionen, hver gang brugeren ændrer sliderens værdi
+  slider.oninput = updateSlider;
+
+  // Kalder funktionen, når siden indlæses
+  updateSlider();
