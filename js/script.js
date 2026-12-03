@@ -47,7 +47,7 @@ colorButtons.forEach(function(button) { //for each gennemgår alle farveknappern
         const selectedVariant = luminaVariants.find(function(variant) {
             return variant.id === selectedColor;
         }); //finder den produktvariant i mit objektarray, der matcher den valgte farves ID
-
+        productColor.textContent = selectedVariant.name.toUpperCase(); //ændrer navnet i HTML med caps lock ud fra objektarrayet
         mainImage.src = `img/front-${selectedColor}.png`; //ændre billedestien via src, § indsat for at den vælger farven (som const foreskriver)
 
         productImages.forEach(function(image, index) { // gennemgår alle små produktbilleder
