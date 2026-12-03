@@ -641,6 +641,12 @@ a {
 }
 
 /* STYLING A SLIDER: Udarbejdet med udgangspunkt i skabelonen fra W3Schools */
+.brightness-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
 .slidecontainer {
   width: 100%;
 }
