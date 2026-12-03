@@ -32,6 +32,7 @@ const colorButtons = document.querySelectorAll(".colors button"); // finde mine 
 const mainImage = document.querySelector(".product-image img"); // finder mit hoved-billede
 const productImages = document.querySelectorAll(".thumbnails img"); // finde mine mindre billeder
 const imageTypes = ["front", "ambient", "above", "totebag", "package"]; //et array med de billedetyper jeg har til produkbillederne (står i samme rækkefølge som mit html)
+const productColor = document.getElementById("product-color"); //finder produktets farvenavn (et span id)
 
 colorButtons.forEach(function(button) { //for each gennemgår alle farveknapperne
     button.addEventListener("click", function() { //tilføjer, at noget sker når der klikkes (event)
