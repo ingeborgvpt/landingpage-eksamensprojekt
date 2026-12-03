@@ -576,5 +576,111 @@ a {
 /* mood sektion */
 #mood {
     background-color: var(--color-light-social-background);
-    padding: 65px;
+    background: linear-gradient( /*denne får baggrundsfarven tli at gradiere ud ligesom i figma, så den glide mere naturligt over til den normale baggrundsfarve */
+    180deg,
+    var(--color-light-social-background) 85%,
+    white 100%
+);
+   padding: 25px 65px 25px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 80px;
+    row-gap: 0;
+    align-items: center;    
+}
+
+#mood h2,
+#mood > p {
+    grid-column: 1 / -1;
+}
+
+.mood-image img {
+    width: 100%;
+    height: auto;
+}
+
+.mode-buttons,
+.effect-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.mode-buttons button, /* fælles styling af alle knappene */
+.effect-buttons button {
+    width: 27%;
+    background-color: #e8dac6;
+    color: var(--color-footer-background-and-social-icons);
+    font-family: var(--font-headings-and-body);
+    font-size: 16px;
+    font-weight: 900;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.mode-buttons button {
+    aspect-ratio: 4 / 5;
+}
+
+.effect-buttons button {
+    aspect-ratio: 1 / 1;
+}
+
+/*hover effekt / active effekt som imiterer at de er valgt funktioner (som dog ikek virker på billedet så vi bruger ikke js til denne del */
+.mode-buttons button:hover,
+.effect-buttons button:hover,
+.mode-buttons button:active,
+.effect-buttons button:active {
+    background-color: #a6907b;
+}
+
+/* STYLING A SLIDER: Udarbejdet med udgangspunkt i skabelonen fra W3Schools */
+.slidecontainer {
+  width: 100%;
+}
+
+.slider {
+  -webkit-appearance: none;
+  width: 100%;
+  height: 15px;
+  border-radius: 5px;
+  background: linear-gradient(
+    to right,
+    #04AA6D 0%,
+    #04AA6D 50%,
+    #d3d3d3 50%,
+    #d3d3d3 100%
+  );
+  outline: none;
+  -webkit-transition: .2s;
+  transition: opacity .2s;
+}
+
+.slider::-webkit-slider-thumb:hover {
+  opacity: 1;
+  background: #04AA6D;
+}
+
+.slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  background: #04AA6D;
+  cursor: pointer;
+}
+
+.slider::-moz-range-thumb {
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  background: #04AA6D;
+  cursor: pointer;
 }
