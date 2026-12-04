@@ -425,11 +425,17 @@ footer  {
     align-items: center;
 }
 
+.product-image {
+    max-width: 520px;
+    margin: 0 auto;
+}
+
 .product-image img {
     width: 100%;
     height: auto;
     object-fit: contain;
     border-radius: 30px;
+    display: block;
 }
 
 /*knapper til produktets farve + styling deraf*/
