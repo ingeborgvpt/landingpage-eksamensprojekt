@@ -362,9 +362,9 @@ footer  {
 /*Find your tone styling*/
 
 #tone {
-    padding: 0px 65px;
+    padding: 0px 65px 30px; /*denne sections padding - der er tilføjet lidt mere ift. højde*/
     margin-bottom: 10px;
-    height: 100%;/*denne sections padding - der er tilføjet lidt mere ift. højde*/
+    height: 100%;
 }
 
 .thumbnails {
