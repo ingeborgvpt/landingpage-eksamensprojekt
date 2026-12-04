@@ -39,7 +39,7 @@ p {
 }
 
 b {
-    font-weight: 800;
+    font-weight: 500;
 }
 
 /* Header */
@@ -710,4 +710,45 @@ a {
 }
 
 /*app sektion*/
+#app {
+    background: white;
+    padding: 25px 65px 65px;
+}
 
+.app-features {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 30px;
+    text-align: center;
+    list-style: none;
+    margin-top: 40px;
+}
+
+.app-features img { /*udlukkende styling af billederne / koner */
+width: 45px;
+height: 45px;
+object-fit: contain;
+margin-bottom: 15px;
+}
+
+.app-features h3 {
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.app-features p { /*individuel styling af paraffen i griddet til app-features*/
+    line-height: 1.5;
+}
+
+.app-downloads {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.app-img {
+    width: 200px;
+    height: auto;
+}
