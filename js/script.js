@@ -1,4 +1,4 @@
-"use strict;"
+"use strict";
 //ARRAY MED PRODUKTINFOMATION
 const luminaVariants = [
     {
