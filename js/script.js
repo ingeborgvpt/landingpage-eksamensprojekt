@@ -50,10 +50,10 @@ colorButtons.forEach(function(button) { //for each gennemgår alle farveknappern
         mainImage.src = `img/front-${selectedColor}.png`; //ændre billedestien via src, § indsat for at den vælger farven (som const foreskriver)
 
         productImages.forEach(function(image, index) { // gennemgår alle små produktbilleder
-    image.src = `img/${imageTypes[index]}-${selectedColor}.png`; //ændrer billedestien ud fra mit array med billedetyper og så den valgte farve
-});
+            image.src = `img/${imageTypes[index]}-${selectedColor}.png`; //ændrer billedestien ud fra mit array med billedetyper og så den valgte farve
+        });
 
-    });
+    });%
 });
 
 //STORT MOTIV SKIFT
