@@ -53,7 +53,7 @@ colorButtons.forEach(function(button) { //for each gennemgår alle farveknappern
             image.src = `img/${imageTypes[index]}-${selectedColor}.png`; //ændrer billedestien ud fra mit array med billedetyper og så den valgte farve
         });
 
-    });%
+    });
 });
 
 //STORT MOTIV SKIFT
